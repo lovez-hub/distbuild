@@ -1,0 +1,7 @@
+/.idea/
+/.vscode/
+.DS_Store
+/coverage.out
+/bin/
+*.test
+/disttest/workdir/
